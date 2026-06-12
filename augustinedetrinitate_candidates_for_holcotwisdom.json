@@ -1,0 +1,760 @@
+{
+  "rhwis-l1": {
+    "rhwis-l1-d1e176": [
+      {
+        "candidate_id": "adt-l1-d1e62",
+        "intersectionCount": 5
+      },
+      {
+        "candidate_id": "adt-l2-d1e273",
+        "intersectionCount": 5
+      }
+    ],
+    "rhwis-l1-d1e357": [
+      {
+        "candidate_id": "adt-l13-d1e1476",
+        "intersectionCount": 5
+      }
+    ]
+  },
+  "rhwis-l4": {
+    "rhwis-l4-d1e582": [
+      {
+        "candidate_id": "adt-l10-d1e1150",
+        "intersectionCount": 5
+      }
+    ]
+  },
+  "rhwis-l7": {
+    "rhwis-l7-d1e99": [
+      {
+        "candidate_id": "adt-l2-d1e201",
+        "intersectionCount": 7
+      }
+    ],
+    "rhwis-l7-d1e151": [
+      {
+        "candidate_id": "adt-l3-d1e368",
+        "intersectionCount": 5
+      }
+    ]
+  },
+  "rhwis-l13": {
+    "rhwis-l13-d1e374": [
+      {
+        "candidate_id": "adt-l4-d1e624",
+        "intersectionCount": 6
+      }
+    ],
+    "rhwis-l13-d1e433": [
+      {
+        "candidate_id": "adt-l2-d1e210",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l3-d1e378",
+        "intersectionCount": 4
+      }
+    ]
+  },
+  "rhwis-l14": {
+    "rhwis-l14-d1e117": [
+      {
+        "candidate_id": "adt-l4-d1e580",
+        "intersectionCount": 5
+      }
+    ],
+    "rhwis-l14-d1e211": [
+      {
+        "candidate_id": "adt-l14-d1e1605",
+        "intersectionCount": 20,
+        "status": "encoded",
+        "note": "auto-detected as already encoded"
+      }
+    ]
+  },
+  "rhwis-l19": {
+    "rhwis-l19-d1e220": [
+      {
+        "candidate_id": "adt-l1-d1e169",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l1-d1e166",
+        "intersectionCount": 5
+      }
+    ]
+  },
+  "rhwis-l25": {
+    "rhwis-l25-d1e98": [
+      {
+        "candidate_id": "adt-l15-d1e1791",
+        "intersectionCount": 5
+      }
+    ]
+  },
+  "rhwis-l28": {
+    "rhwis-l28-d1e375": [
+      {
+        "candidate_id": "adt-l1-d1e125",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l1-d1e163",
+        "intersectionCount": 5
+      }
+    ]
+  },
+  "rhwis-l35": {
+    "rhwis-l35-d1e241": [
+      {
+        "candidate_id": "adt-l14-d1e1659",
+        "intersectionCount": 4
+      }
+    ]
+  },
+  "rhwis-l37": {
+    "rhwis-l37-d1e148": [
+      {
+        "candidate_id": "adt-l1-d1e59",
+        "intersectionCount": 5
+      }
+    ]
+  },
+  "rhwis-l47": {
+    "rhwis-l47-d1e454": [
+      {
+        "candidate_id": "adt-l2-d1e327",
+        "intersectionCount": 8,
+        "status": "encoded",
+        "note": "auto-detected as already encoded"
+      }
+    ]
+  },
+  "rhwis-l50": {
+    "rhwis-l50-d1e268": [
+      {
+        "candidate_id": "adt-l13-d1e1488",
+        "intersectionCount": 5
+      },
+      {
+        "candidate_id": "adt-l15-d1e1912",
+        "intersectionCount": 6
+      }
+    ]
+  },
+  "rhwis-l51": {
+    "rhwis-l51-d1e250": [
+      {
+        "candidate_id": "adt-l1-d1e173",
+        "intersectionCount": 4
+      }
+    ]
+  },
+  "rhwis-l57": {
+    "rhwis-l57-d1e401": [
+      {
+        "candidate_id": "adt-l1-d1e169",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l1-d1e166",
+        "intersectionCount": 7
+      }
+    ]
+  },
+  "rhwis-l64": {
+    "rhwis-l64-d1e386": [
+      {
+        "candidate_id": "adt-l13-d1e1466",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l13-d1e1492",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l4-d1e513",
+        "intersectionCount": 4
+      }
+    ]
+  },
+  "rhwis-l69": {
+    "rhwis-l69-d1e113": [
+      {
+        "candidate_id": "adt-l1-d1e169",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l1-d1e176",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l6-d1e823",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l1-d1e87",
+        "intersectionCount": 6
+      },
+      {
+        "candidate_id": "adt-l14-d1e1675",
+        "intersectionCount": 6
+      },
+      {
+        "candidate_id": "adt-l4-d1e621",
+        "intersectionCount": 6
+      }
+    ]
+  },
+  "rhwis-l75": {
+    "rhwis-l75-d1e282": [
+      {
+        "candidate_id": "adt-l8-d1e999",
+        "intersectionCount": 8
+      }
+    ]
+  },
+  "rhwis-l77": {
+    "rhwis-l77-d1e304": [
+      {
+        "candidate_id": "adt-l14-d1e1659",
+        "intersectionCount": 5
+      }
+    ]
+  },
+  "rhwis-l81": {
+    "rhwis-l81-d1e202": [
+      {
+        "candidate_id": "adt-l15-d1e1693",
+        "intersectionCount": 5
+      }
+    ]
+  },
+  "rhwis-l82": {
+    "rhwis-l82-d1e254": [
+      {
+        "candidate_id": "adt-l8-d1e1009",
+        "intersectionCount": 5
+      }
+    ]
+  },
+  "rhwis-l83": {
+    "rhwis-l83-d1e115": [
+      {
+        "candidate_id": "adt-l13-d1e1435",
+        "intersectionCount": 19,
+        "status": "encoded",
+        "note": "auto-detected as already encoded"
+      },
+      {
+        "candidate_id": "adt-l4-d1e624",
+        "intersectionCount": 6
+      }
+    ]
+  },
+  "rhwis-l84": {
+    "rhwis-l84-d1e340": [
+      {
+        "candidate_id": "adt-l1-d1e138",
+        "intersectionCount": 6
+      },
+      {
+        "candidate_id": "adt-l2-d1e327",
+        "intersectionCount": 9
+      }
+    ]
+  },
+  "rhwis-l86": {
+    "rhwis-l86-d1e257": [
+      {
+        "candidate_id": "adt-l4-d1e551",
+        "intersectionCount": 5
+      }
+    ]
+  },
+  "rhwis-l87": {
+    "rhwis-l87-d1e95": [
+      {
+        "candidate_id": "adt-l13-d1e1476",
+        "intersectionCount": 6
+      }
+    ]
+  },
+  "rhwis-l88": {
+    "rhwis-l88-d1e273": [
+      {
+        "candidate_id": "adt-l1-d1e71",
+        "intersectionCount": 5
+      },
+      {
+        "candidate_id": "adt-l2-d1e277",
+        "intersectionCount": 5
+      }
+    ]
+  },
+  "rhwis-l91": {
+    "rhwis-l91-d1e117": [
+      {
+        "candidate_id": "adt-l14-d1e460",
+        "intersectionCount": 9,
+        "status": "not_found",
+        "note": "both texts independently quote 1 Cor 4:7; no De Trinitate citation in the paragraph"
+      }
+    ]
+  },
+  "rhwis-l96": {
+    "rhwis-l96-d1e119": [
+      {
+        "candidate_id": "adt-l8-d1e999",
+        "intersectionCount": 6
+      }
+    ]
+  },
+  "rhwis-l100": {
+    "rhwis-l100-d1e115": [
+      {
+        "candidate_id": "adt-l15-d1e1893",
+        "intersectionCount": 10,
+        "status": "not_found",
+        "note": "same Romans 5:5 'caritas Dei diffusa est' overlap as other candidates in this paragraph; no De Trinitate book 15 citation present"
+      },
+      {
+        "candidate_id": "adt-l13-d1e1460",
+        "intersectionCount": 11,
+        "status": "not_found",
+        "note": "paragraph cites De Trin. 7.13 in passing; shared text 'caritas Dei diffusa est' is attributed to Rom. 5, not De Trinitate; candidate is from book 13"
+      },
+      {
+        "candidate_id": "adt-l8-d1e996",
+        "intersectionCount": 11,
+        "status": "not_found",
+        "note": "shared text 'caritas Dei diffusa est' from Rom. 5:5; paragraph cites De Trin. 7.13 only in passing, not book 8"
+      },
+      {
+        "candidate_id": "adt-l1-d1e138",
+        "intersectionCount": 6
+      },
+      {
+        "candidate_id": "adt-l13-d1e1504",
+        "intersectionCount": 6
+      },
+      {
+        "candidate_id": "adt-l5-d1e750",
+        "intersectionCount": 6
+      },
+      {
+        "candidate_id": "adt-l7-d1e874",
+        "intersectionCount": 7
+      }
+    ]
+  },
+  "rhwis-l102": {
+    "rhwis-l102-d1e124": [
+      {
+        "candidate_id": "adt-l1-d1e71",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l12-d1e1309",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l7-d1e921",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l14-d1e1675",
+        "intersectionCount": 5
+      }
+    ]
+  },
+  "rhwis-l103": {
+    "rhwis-l103-d1e186": [
+      {
+        "candidate_id": "adt-l1-d1e131",
+        "intersectionCount": 7
+      }
+    ]
+  },
+  "rhwis-l105": {
+    "rhwis-l105-d1e163": [
+      {
+        "candidate_id": "adt-l2-d1e210",
+        "intersectionCount": 7
+      },
+      {
+        "candidate_id": "adt-l3-d1e378",
+        "intersectionCount": 7
+      }
+    ]
+  },
+  "rhwis-l110": {
+    "rhwis-l110-d1e304": [
+      {
+        "candidate_id": "adt-l14-d1e1630",
+        "intersectionCount": 5
+      }
+    ],
+    "rhwis-l110-d1e379": [
+      {
+        "candidate_id": "adt-l1-d1e112",
+        "intersectionCount": 6
+      }
+    ]
+  },
+  "rhwis-l113": {
+    "rhwis-l113-d1e95": [
+      {
+        "candidate_id": "adt-l13-d1e1444",
+        "intersectionCount": 8,
+        "status": "encoded",
+        "note": "auto-detected as already encoded"
+      }
+    ]
+  },
+  "rhwis-l117": {
+    "rhwis-l117-d1e272": [
+      {
+        "candidate_id": "adt-l10-d1e1178",
+        "intersectionCount": 12,
+        "status": "encoded",
+        "note": "auto-detected as already encoded"
+      }
+    ]
+  },
+  "rhwis-l118": {
+    "rhwis-l118-d1e121": [
+      {
+        "candidate_id": "adt-l1-d1e71",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l12-d1e1309",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l14-d1e1675",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l7-d1e921",
+        "intersectionCount": 4
+      }
+    ],
+    "rhwis-l118-d1e337": [
+      {
+        "candidate_id": "adt-l1-d1e52",
+        "intersectionCount": 5
+      }
+    ]
+  },
+  "rhwis-l122": {
+    "rhwis-l122-d1e95": [
+      {
+        "candidate_id": "adt-l1-d1e97",
+        "intersectionCount": 5
+      },
+      {
+        "candidate_id": "adt-l2-d1e201",
+        "intersectionCount": 7
+      }
+    ]
+  },
+  "rhwis-l123": {
+    "rhwis-l123-d1e95": [
+      {
+        "candidate_id": "adt-l2-d1e305",
+        "intersectionCount": 6
+      },
+      {
+        "candidate_id": "adt-l15-d1e1696",
+        "intersectionCount": 7
+      }
+    ]
+  },
+  "rhwis-l124": {
+    "rhwis-l124-d1e113": [
+      {
+        "candidate_id": "adt-l3-d1e463",
+        "intersectionCount": 10,
+        "status": "not_found",
+        "note": "both texts independently quote Wisdom 9:14-16 ('difficile aestimamus quae in terra sunt'); no De Trinitate citation in the paragraph"
+      }
+    ],
+    "rhwis-l124-d1e356": [
+      {
+        "candidate_id": "adt-l1-d1e138",
+        "intersectionCount": 6
+      },
+      {
+        "candidate_id": "adt-l8-d1e999",
+        "intersectionCount": 6
+      }
+    ]
+  },
+  "rhwis-l129": {
+    "rhwis-l129-d1e446": [
+      {
+        "candidate_id": "adt-l2-d1e277",
+        "intersectionCount": 10,
+        "status": "not_found",
+        "note": "both texts independently quote Phil 2:6-7; MS cites Augustine City of God 18.19, not De Trinitate book 2"
+      },
+      {
+        "candidate_id": "adt-l1-d1e71",
+        "intersectionCount": 12,
+        "status": "not_found",
+        "note": "both texts quote Phil 2:6-7; MS cites Augustine City of God 18, not De Trinitate"
+      },
+      {
+        "candidate_id": "adt-l1-d1e125",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l1-d1e163",
+        "intersectionCount": 8
+      }
+    ]
+  },
+  "rhwis-l130": {
+    "rhwis-l130-d1e373": [
+      {
+        "candidate_id": "adt-l8-d1e999",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l9-d1e1081",
+        "intersectionCount": 7
+      }
+    ]
+  },
+  "rhwis-l131": {
+    "rhwis-l131-d1e95": [
+      {
+        "candidate_id": "adt-l15-d1e1734",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l2-d1e334",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l2-d1e210",
+        "intersectionCount": 7
+      },
+      {
+        "candidate_id": "adt-l3-d1e378",
+        "intersectionCount": 7
+      }
+    ]
+  },
+  "rhwis-l133": {
+    "rhwis-l133-d1e395": [
+      {
+        "candidate_id": "adt-l2-d1e327",
+        "intersectionCount": 4
+      }
+    ]
+  },
+  "rhwis-l135": {
+    "rhwis-l135-d1e280": [
+      {
+        "candidate_id": "adt-l1-d1e163",
+        "intersectionCount": 6
+      }
+    ]
+  },
+  "rhwis-l143": {
+    "rhwis-l143-d1e121": [
+      {
+        "candidate_id": "adt-l11-d1e1283",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l3-d1e435",
+        "intersectionCount": 4
+      }
+    ]
+  },
+  "rhwis-l155": {
+    "rhwis-l155-d1e139": [
+      {
+        "candidate_id": "adt-l1-d1e14",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l1-d1e87",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l5-d1e680",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l7-d1e902",
+        "intersectionCount": 4
+      }
+    ]
+  },
+  "rhwis-l156": {
+    "rhwis-l156-d1e113": [
+      {
+        "candidate_id": "adt-l15-d1e1696",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l2-d1e305",
+        "intersectionCount": 4
+      }
+    ]
+  },
+  "rhwis-l157": {
+    "rhwis-l157-d1e95": [
+      {
+        "candidate_id": "adt-l3-d1e463",
+        "intersectionCount": 8
+      }
+    ]
+  },
+  "rhwis-l169": {
+    "rhwis-l169-d1e183": [
+      {
+        "candidate_id": "adt-l1-d1e87",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l14-d1e1675",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l4-d1e621",
+        "intersectionCount": 4
+      }
+    ]
+  },
+  "rhwis-l171": {
+    "rhwis-l171-d1e177": [
+      {
+        "candidate_id": "adt-l12-d1e1350",
+        "intersectionCount": 4
+      }
+    ]
+  },
+  "rhwis-l177": {
+    "rhwis-l177-d1e204": [
+      {
+        "candidate_id": "adt-l15-d1e1696",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l15-d1e1747",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l13-d1e1507",
+        "intersectionCount": 5
+      }
+    ]
+  },
+  "rhwis-l178": {
+    "rhwis-l178-d1e95": [
+      {
+        "candidate_id": "adt-l3-d1e457",
+        "intersectionCount": 11,
+        "status": "not_found",
+        "note": "shared vocabulary about Moses' serpent and Joh. 3:14; no explicit De Trinitate citation in paragraph"
+      }
+    ]
+  },
+  "rhwis-l185": {
+    "rhwis-l185-d1e156": [
+      {
+        "candidate_id": "adt-l10-d1e1150",
+        "intersectionCount": 5
+      }
+    ]
+  },
+  "rhwis-l187": {
+    "rhwis-l187-d1e361": [
+      {
+        "candidate_id": "adt-l1-d1e59",
+        "intersectionCount": 8
+      }
+    ]
+  },
+  "rhwis-l191": {
+    "rhwis-l191-d1e333": [
+      {
+        "candidate_id": "adt-l8-d1e968",
+        "intersectionCount": 4
+      }
+    ]
+  },
+  "rhwis-l193": {
+    "rhwis-l193-d1e95": [
+      {
+        "candidate_id": "adt-l3-d1e403",
+        "intersectionCount": 5
+      }
+    ],
+    "rhwis-l193-d1e199": [
+      {
+        "candidate_id": "adt-l13-d1e1428",
+        "intersectionCount": 6
+      }
+    ]
+  },
+  "rhwis-l196": {
+    "rhwis-l196-d1e111": [
+      {
+        "candidate_id": "adt-l4-d1e615",
+        "intersectionCount": 4
+      }
+    ]
+  },
+  "rhwis-l197": {
+    "rhwis-l197-d1e301": [
+      {
+        "candidate_id": "adt-l1-d1e131",
+        "intersectionCount": 4
+      }
+    ]
+  },
+  "rhwis-l203": {
+    "rhwis-l203-d1e339": [
+      {
+        "candidate_id": "adt-l2-d1e213",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l4-d1e627",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l2-d1e242",
+        "intersectionCount": 5
+      }
+    ]
+  },
+  "rhwis-l212": {
+    "rhwis-l212-d1e402": [
+      {
+        "candidate_id": "adt-l1-d1e71",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l14-d1e1675",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l7-d1e921",
+        "intersectionCount": 4
+      },
+      {
+        "candidate_id": "adt-l12-d1e1309",
+        "intersectionCount": 5
+      }
+    ]
+  }
+}
