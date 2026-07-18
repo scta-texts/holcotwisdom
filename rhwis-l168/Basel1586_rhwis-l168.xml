@@ -151,7 +151,7 @@
           <!--sap_Page_591.xml-->
           <pb ed="#B1" n="557"/>
           <lb ed="#B1" n="1"/>gustinus 5. de Ciuitate DEI, cap. 15. vel 19. secundum librum nostrum, 
-          <lb ed="#B1" n="2"/><quote source="http://scta.info/resource/adcd-l1-d1e87@18-127">Marcus iste imperator Romanus captiuus fuit apud Carthaginenses, qui cum
+          <lb ed="#B1" n="2"/><quote xml:id="rhwis-l168-Qd1e329" source="http://scta.info/resource/adcd-l1-d1e87@18-127">Marcus iste imperator Romanus captiuus fuit apud Carthaginenses, qui cum
           <lb ed="#B1" n="3"/>mallent a Romanis suos reddi captiuos, quam Romanorum captiuos tenere:t
           <lb ed="#B1" n="4"/>Regillum istum cum legatis suis Romam miserunt, prius iuramento
           constri<lb ed="#B1" n="5" break="no"/>ctum se Carthaginem rediturum, si illud quod uolebant minime peregisset.
