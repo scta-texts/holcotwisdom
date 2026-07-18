@@ -3,7 +3,9 @@
     "rhwis-l3-d1e301": [
       {
         "candidate_id": "adcd-l21-d1e3657",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS is about Scribes and Pharisees wanting honor; adcd is about almsgiving and perpetual sin; no shared text"
       }
     ],
     "rhwis-l3-d1e515": [
@@ -19,7 +21,9 @@
     "rhwis-l7-d1e298": [
       {
         "candidate_id": "adcd-l14-d1e2044",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS is about reins/heart/tongue; adcd is about emotions of citizens of the holy city; no direct quote"
       }
     ]
   },
@@ -27,7 +31,9 @@
     "rhwis-l8-d1e545": [
       {
         "candidate_id": "adcd-l1-d1e33",
-        "intersectionCount": 6
+        "intersectionCount": 6,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Rom 2:5 'secundum duritiam...thesaurizas tibi iram in die irae'; MS attributes to 'Ro. 2.'"
       }
     ]
   },
@@ -35,7 +41,9 @@
     "rhwis-l11-d1e148": [
       {
         "candidate_id": "adcd-l20-d1e3228",
-        "intersectionCount": 8
+        "intersectionCount": 8,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Matt 13:41-42 'exibunt angeli et separabunt malos de medio iustorum et mittent eos in caminum ignis'; MS attributes to Matt 13"
       }
     ]
   },
@@ -43,11 +51,15 @@
     "rhwis-l12-d1e386": [
       {
         "candidate_id": "adcd-l17-d1e2610",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       },
       {
         "candidate_id": "adcd-l20-d1e3307",
-        "intersectionCount": 7
+        "intersectionCount": 7,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Col 3:3 'Mortui enim estis et vita vestra abscondita est cum Christo'; MS attributes to 'Coloss. 3.'"
       }
     ]
   },
@@ -61,31 +73,43 @@
       },
       {
         "candidate_id": "adcd-l11-d1e1574",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Gen 1:3 'Dixit Deus fiat lux'; MS attributes to Genesis"
       },
       {
         "candidate_id": "adcd-l11-d1e1660",
-        "intersectionCount": 6
+        "intersectionCount": 6,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Gen 1:3 'Dixit Deus fiat lux et facta est lux'; MS attributes to Genesis"
       },
       {
         "candidate_id": "adcd-l11-d1e1612",
-        "intersectionCount": 9
+        "intersectionCount": 9,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Gen 1:3-4 'Dixit Deus fiat lux et facta est lux et vidit Deus lucem quod esset bona'; both discussing creation narrative"
       }
     ],
     "rhwis-l13-d1e374": [
       {
         "candidate_id": "adcd-l10-d1e1423",
-        "intersectionCount": 6
+        "intersectionCount": 6,
+        "status": "not_found",
+        "note": "false positive \u2014 both use 'caelum et terra et omnia quae in eis sunt'; MS attributes to 'Aug. 10. Confes. ca. 18', not City of God"
       }
     ],
     "rhwis-l13-d1e433": [
       {
         "candidate_id": "adcd-l12-d1e213",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       },
       {
         "candidate_id": "adcd-l15-d1e2160",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       }
     ]
   },
@@ -93,11 +117,15 @@
     "rhwis-l15-d1e115": [
       {
         "candidate_id": "adcd-l5-d1e699",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS is about Epicurean denial of afterlife; adcd is about Cicero and divination/foreknowledge; no shared text"
       },
       {
         "candidate_id": "adcd-l5-d1e708",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS is about the evil opinion that death is total annihilation; adcd is about Cicero and fate/causation; no shared text"
       }
     ]
   },
@@ -105,7 +133,9 @@
     "rhwis-l16-d1e266": [
       {
         "candidate_id": "adcd-l20-d1e3332",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       }
     ]
   },
@@ -113,15 +143,21 @@
     "rhwis-l17-d1e154": [
       {
         "candidate_id": "adcd-l8-d1e1140",
-        "intersectionCount": 15
+        "intersectionCount": 15,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Rom 1:21-22 'euanuerunt in cogitationibus suis'; MS attributes to 'Ro. 1'"
       },
       {
         "candidate_id": "adcd-l8-d1e1204",
-        "intersectionCount": 15
+        "intersectionCount": 15,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Rom 1:21-22 'euanuerunt in cogitationibus suis'; MS attributes to 'Ro. 1'"
       },
       {
         "candidate_id": "adcd-l14-d1e2142",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites Rom 1:21-22 'euanuerunt in cogitationibus suis'; adcd is the 'two cities' passage; no direct text match"
       }
     ]
   },
@@ -129,7 +165,9 @@
     "rhwis-l18-d1e575": [
       {
         "candidate_id": "adcd-l5-d1e743",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites 'Aug. de communi uita clericorum' (not City of God); false positive"
       }
     ]
   },
@@ -137,15 +175,21 @@
     "rhwis-l19-d1e220": [
       {
         "candidate_id": "adcd-l20-d1e3288",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites John 5; adcd from book 20 also cites John 5; false positive"
       },
       {
         "candidate_id": "adcd-l20-d1e3244",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites John 5:28 'omnes qui in monumentis sunt audient vocem Filii Dei'; adcd also cites John 5; MS attributes to 'Ioh. 5.'"
       },
       {
         "candidate_id": "adcd-l20-d1e3247",
-        "intersectionCount": 9
+        "intersectionCount": 9,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite John 5 'omnes qui in monumentis sunt audient vocem Filij DEI'; MS attributes to 'Saluatoris Iob. 5.'"
       }
     ]
   },
@@ -153,19 +197,27 @@
     "rhwis-l20-d1e519": [
       {
         "candidate_id": "adcd-l21-d1e3609",
-        "intersectionCount": 10
+        "intersectionCount": 10,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Matt 25 'Venite benedicti...Discedite maledicti'; MS attributes to 'dicente Domino'"
       },
       {
         "candidate_id": "adcd-l20-d1e3237",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites Matt 22 parable of wedding feast; adcd cites Matt 25 Last Judgment; both cite Matthew independently"
       },
       {
         "candidate_id": "adcd-l21-d1e3514",
-        "intersectionCount": 8
+        "intersectionCount": 8,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Matt 25:41 'Discedite maledicti in ignem aeternum qui paratus est diabolo et angelis eius'; MS attributes to 'Domino'"
       },
       {
         "candidate_id": "adcd-l21-d1e3603",
-        "intersectionCount": 8
+        "intersectionCount": 8,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Matt 25:41 'Discedite maledicti in ignem aeternum qui paratus est diabolo et angelis eius'; MS attributes to 'Domino'"
       }
     ]
   },
@@ -173,19 +225,27 @@
     "rhwis-l22-d1e266": [
       {
         "candidate_id": "adcd-l21-d1e3632",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites Gal 5; no additional City of God attribution; false positive"
       },
       {
         "candidate_id": "adcd-l21-d1e3635",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites Gal 5; no additional City of God attribution; false positive"
       },
       {
         "candidate_id": "adcd-l14-d1e1946",
-        "intersectionCount": 6
+        "intersectionCount": 6,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Gal 5:19-21 'Manifesta sunt opera carnis...qui talia agunt regnum Dei non possidebunt'; MS attributes to 'Apostol. ad Galat. 5.'"
       },
       {
         "candidate_id": "adcd-l21-d1e3625",
-        "intersectionCount": 7
+        "intersectionCount": 7,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Gal 5:19-21 'Manifesta sunt opera carnis...qui talia agunt regnum Dei non possidebunt'; MS attributes to 'Apostol. ad Galat. 5.'"
       }
     ]
   },
@@ -193,7 +253,9 @@
     "rhwis-l23-d1e374": [
       {
         "candidate_id": "adcd-l20-d1e3231",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       }
     ]
   },
@@ -201,21 +263,29 @@
     "rhwis-l24-d1e422": [
       {
         "candidate_id": "adcd-l16-d1e2504",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       },
       {
         "candidate_id": "adcd-l16-d1e2520",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       }
     ],
     "rhwis-l24-d1e529": [
       {
         "candidate_id": "adcd-l11-d1e1568",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       },
       {
         "candidate_id": "adcd-l11-d1e1660",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       }
     ]
   },
@@ -223,7 +293,9 @@
     "rhwis-l25-d1e525": [
       {
         "candidate_id": "adcd-l17-d1e2610",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites 1 John 5:3 'mandata eius gravia non sunt'; adcd cites Col 3:3; no direct quote from City of God"
       }
     ]
   },
@@ -231,7 +303,9 @@
     "rhwis-l27-d1e114": [
       {
         "candidate_id": "adcd-l17-d1e2714",
-        "intersectionCount": 8
+        "intersectionCount": 8,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Wis 2:17-18 'Videamus si sermones illius veri sunt...sciemus quae erunt novissima illius'; MS paraphrases impious speech, not citing Augustine"
       }
     ]
   },
@@ -239,7 +313,9 @@
     "rhwis-l31-d1e292": [
       {
         "candidate_id": "adcd-l20-d1e3281",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       }
     ]
   },
@@ -247,13 +323,17 @@
     "rhwis-l32-d1e188": [
       {
         "candidate_id": "adcd-l21-d1e3647",
-        "intersectionCount": 9
+        "intersectionCount": 9,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Matt 10:37 'Qui amat patrem uel matrem plus quam me non est me dignus'; MS attributes to 'CHRISTVS dixit Matth. 10.'"
       }
     ],
     "rhwis-l32-d1e289": [
       {
         "candidate_id": "adcd-l14-d1e2044",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites Gregory on divine dispensation allowing temptation; adcd is about philosophers vs. City of God citizens; no direct quote"
       }
     ]
   },
@@ -261,17 +341,23 @@
     "rhwis-l33-d1e227": [
       {
         "candidate_id": "adcd-l16-d1e2448",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS is about clergy/novices/testing; adcd is about Abraham's battles and Lot; no shared text"
       },
       {
         "candidate_id": "adcd-l17-d1e2698",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS is about testing candidates before promotion; adcd is about Ps 110:1 Messianic prophecy; no shared quote"
       }
     ],
     "rhwis-l33-d1e405": [
       {
         "candidate_id": "adcd-l15-d1e2173",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       }
     ]
   },
@@ -279,7 +365,9 @@
     "rhwis-l35-d1e98": [
       {
         "candidate_id": "adcd-l20-d1e3231",
-        "intersectionCount": 18
+        "intersectionCount": 18,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Matt 19:28 'Vos qui secuti estis me in regeneratione'; MS attributes to 'Matthaei 19', not City of God"
       }
     ]
   },
@@ -287,7 +375,9 @@
     "rhwis-l39-d1e144": [
       {
         "candidate_id": "adcd-l19-d1e3108",
-        "intersectionCount": 6
+        "intersectionCount": 6,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Rom 6:22 'habetis fructum vestrum in sanctificationem finem vero vitam aeternam'; MS attributes to 'ad Rom. 6.'"
       }
     ]
   },
@@ -313,25 +403,35 @@
     "rhwis-l57-d1e119": [
       {
         "candidate_id": "adcd-l20-d1e3329",
-        "intersectionCount": 15
+        "intersectionCount": 15,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite 1 Thess 4 'ipse Dominus in iussu et in uoce archangeli'; MS attributes to 'Apost. 1. Thess. 4'"
       }
     ],
     "rhwis-l57-d1e401": [
       {
         "candidate_id": "adcd-l20-d1e3247",
-        "intersectionCount": 10
+        "intersectionCount": 10,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite John 5 'omnes qui in monumentis sunt audient vocem eius'; MS attributes to 'Ioh. 5.'"
       },
       {
         "candidate_id": "adcd-l20-d1e3288",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites John 5; adcd from book 20 also cites same Johannine text; false positive"
       },
       {
         "candidate_id": "adcd-l20-d1e3329",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites John 5; adcd from book 20 also cites same Johannine text; false positive"
       },
       {
         "candidate_id": "adcd-l20-d1e3244",
-        "intersectionCount": 6
+        "intersectionCount": 6,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite John 5 'Veniet hora et nunc est quando mortui audient vocem Filii Dei'; MS attributes to 'Ioh. 5.'"
       }
     ]
   },
@@ -339,7 +439,9 @@
     "rhwis-l58-d1e347": [
       {
         "candidate_id": "adcd-l20-d1e3212",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "encoded",
+        "note": "MS cites 'August. 10. de Ciuit. DEI cap. 1. dicit quod, per quot dies hoc iudicium tendatur, incertum est'; corrected existing encoding from adcd-l1-d1e8 to adcd-l20-d1e3212@33-40"
       }
     ]
   },
@@ -365,7 +467,9 @@
     "rhwis-l70-d1e335": [
       {
         "candidate_id": "adcd-l17-d1e2711",
-        "intersectionCount": 6
+        "intersectionCount": 6,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Ps 68:22 'dederunt in escam meam fel et in siti mea dederunt acetum'; MS attributes to Psalm"
       }
     ]
   },
@@ -387,11 +491,15 @@
     "rhwis-l72-d1e364": [
       {
         "candidate_id": "adcd-l20-d1e3316",
-        "intersectionCount": 13
+        "intersectionCount": 13,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite 2 Pet 3 'dies Domini ut fur...caeli magno impetu transcurrent'; MS attributes to 'Petrus, 2. canon. sua. c. 3.'"
       },
       {
         "candidate_id": "adcd-l20-d1e3367",
-        "intersectionCount": 8
+        "intersectionCount": 8,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite 2 Pet 3 'dies Domini ut fur...caeli magno impetu transcurrent'; MS attributes to 'Petrus 2. canon. sua. c. 3.'"
       }
     ],
     "rhwis-l72-d1e382": [
@@ -407,19 +515,25 @@
     "rhwis-l73-d1e115": [
       {
         "candidate_id": "adcd-l20-d1e3316",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS discusses judgment/separation/incarceration; adcd cites 2 Peter on the last day; no shared direct quote"
       }
     ],
     "rhwis-l73-d1e288": [
       {
         "candidate_id": "adcd-l20-d1e3357",
-        "intersectionCount": 8
+        "intersectionCount": 8,
+        "status": "encoded",
+        "note": "genuine quote; MS cites 'August. dicit 2. de Ciuit. DEI, cap. 22' (book 20); encoded adcd-l20-d1e3357@237-278"
       }
     ],
     "rhwis-l73-d1e320": [
       {
         "candidate_id": "adcd-l21-d1e3518",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites 'Aug. 2. de Ciu. DEI cap. 1. & 10.' about hellfire; adcd-l21-d1e3518 is about the rich man parable; no text match"
       }
     ]
   },
@@ -427,11 +541,15 @@
     "rhwis-l75-d1e282": [
       {
         "candidate_id": "adcd-l16-d1e2394",
-        "intersectionCount": 7
+        "intersectionCount": 7,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Ps 52:4 'Omnes declinauerunt simul inutiles facti sunt'; MS attributes to Psalm"
       },
       {
         "candidate_id": "adcd-l4-d1e579",
-        "intersectionCount": 7
+        "intersectionCount": 7,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Matt 11:29 'Discite a me quia mitis sum et humilis corde'; MS attributes to 'Matth. 11'"
       }
     ]
   },
@@ -439,15 +557,21 @@
     "rhwis-l77-d1e304": [
       {
         "candidate_id": "adcd-l10-d1e1392",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS is about judicial procedure; adcd is about sacrifice; no direct quote"
       },
       {
         "candidate_id": "adcd-l14-d1e2091",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS is about judicial procedure; adcd is about libido; no shared content"
       },
       {
         "candidate_id": "adcd-l22-d1e3720",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 no direct quote; shared vocabulary around conforming/concordia"
       }
     ]
   },
@@ -455,19 +579,27 @@
     "rhwis-l80-d1e179": [
       {
         "candidate_id": "adcd-l14-d1e2044",
-        "intersectionCount": 7
+        "intersectionCount": 7,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite 1 John 1:8 'si dixerimus quia peccatum non habemus nos ipsos seducimus'"
       },
       {
         "candidate_id": "adcd-l14-d1e2054",
-        "intersectionCount": 7
+        "intersectionCount": 7,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite 1 John 1:8 'si dixerimus quia peccatum non habemus nos ipsos seducimus'"
       },
       {
         "candidate_id": "adcd-l20-d1e3313",
-        "intersectionCount": 7
+        "intersectionCount": 7,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite 1 John 1:8 'si dixerimus quia peccatum non habemus nos ipsos seducimus'"
       },
       {
         "candidate_id": "adcd-l20-d1e3376",
-        "intersectionCount": 7
+        "intersectionCount": 7,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite 1 John 1:8 'si dixerimus quia peccatum non habemus nos ipsos seducimus'"
       }
     ]
   },
@@ -475,13 +607,17 @@
     "rhwis-l83-d1e115": [
       {
         "candidate_id": "adcd-l10-d1e1423",
-        "intersectionCount": 6
+        "intersectionCount": 6,
+        "status": "not_found",
+        "note": "false positive \u2014 both use 'caelum et terra et omnia quae in eis sunt'; MS attributes quote to 'Aug. 4. Confessionum cap. 8' and 'Aug. 1. lib. de libero arbitrio', not City of God"
       }
     ],
     "rhwis-l83-d1e279": [
       {
         "candidate_id": "adcd-l22-d1e3820",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       }
     ]
   },
@@ -489,11 +625,15 @@
     "rhwis-l85-d1e95": [
       {
         "candidate_id": "adcd-l20-d1e3253",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS is about wisdom for kings; no overlap with adcd text on two resurrections from Revelation"
       },
       {
         "candidate_id": "adcd-l20-d1e3291",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS is about wisdom for kings; no overlap with adcd text on resurrection"
       }
     ]
   },
@@ -501,11 +641,15 @@
     "rhwis-l87-d1e223": [
       {
         "candidate_id": "adcd-l2-d1e271",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; MS paragraph already encoded with adcd-l19-d1e3184 and adcd-l19-d1e3156 definitions; adcd-l2-d1e271 shares thematic vocabulary but no explicit citation from book 2"
       },
       {
         "candidate_id": "adcd-l19-d1e3184",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "encoded",
+        "note": "MS attributes to 'August.19. de Ciui. DEI, cap. 24.'; second definition 'Populus est cetus multitudinis rationalis rerum quas diligit communione concordi sociatus' matches adcd-l19-d1e3184@13-23"
       }
     ]
   },
@@ -513,7 +657,9 @@
     "rhwis-l88-d1e273": [
       {
         "candidate_id": "adcd-l13-d1e1928",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       }
     ]
   },
@@ -521,7 +667,9 @@
     "rhwis-l89-d1e106": [
       {
         "candidate_id": "adcd-l10-d1e1483",
-        "intersectionCount": 6
+        "intersectionCount": 6,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite John 6:63 'Spiritus est qui vivificat caro autem non prodest quicquam'; MS attributes to 'Iohan. 6.'"
       }
     ]
   },
@@ -529,11 +677,15 @@
     "rhwis-l90-d1e248": [
       {
         "candidate_id": "adcd-l21-d1e3571",
-        "intersectionCount": 8
+        "intersectionCount": 8,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Sir 40:1 'Graue iugum super filios Adam a die exitus de uentre matris eorum'; MS attributes to 'Bern.'"
       },
       {
         "candidate_id": "adcd-l21-d1e3575",
-        "intersectionCount": 8
+        "intersectionCount": 8,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Sir 40:1 'Graue iugum super filios Adam a die exitus de uentre matris eorum'; MS attributes to 'Bern.'"
       }
     ]
   },
@@ -541,7 +693,9 @@
     "rhwis-l91-d1e117": [
       {
         "candidate_id": "adcd-l17-d1e2617",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Jer 9:23 'non glorietur prudens in sua prudentia'; no attribution to City of God"
       }
     ]
   },
@@ -549,11 +703,15 @@
     "rhwis-l95-d1e184": [
       {
         "candidate_id": "adcd-l18-d1e3011",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 MS is about Hippocrates/Boethius; no City of God attribution"
       },
       {
         "candidate_id": "adcd-l18-d1e3008",
-        "intersectionCount": 6
+        "intersectionCount": 6,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Rom 8:28 'diligentibus Deum omnia cooperantur in bonum'; MS attributes to Rom 8"
       }
     ]
   },
@@ -561,7 +719,9 @@
     "rhwis-l96-d1e487": [
       {
         "candidate_id": "adcd-l20-d1e3244",
-        "intersectionCount": 7
+        "intersectionCount": 7,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite 2 Cor 5:15 'ut qui viuunt iam non sibi viuant sed ei qui pro eis mortuus est'; MS paraphrases Augustine's Confessions context"
       }
     ]
   },
@@ -569,7 +729,9 @@
     "rhwis-l99-d1e95": [
       {
         "candidate_id": "adcd-l10-d1e1506",
-        "intersectionCount": 7
+        "intersectionCount": 7,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite 1 Cor 1 'Christum Dei virtutem et Dei sapientiam'; MS attributes to '1. Corinth.1.'"
       }
     ]
   },
@@ -577,11 +739,15 @@
     "rhwis-l105-d1e163": [
       {
         "candidate_id": "adcd-l12-d1e213",
-        "intersectionCount": 7
+        "intersectionCount": 7,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Wis 8:1 'attingit a fine usque ad finem fortiter et disponit omnia suauiter'; MS directly quotes Wisdom"
       },
       {
         "candidate_id": "adcd-l15-d1e2160",
-        "intersectionCount": 7
+        "intersectionCount": 7,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Wis 8:1 'attingit a fine usque ad finem fortiter et disponit omnia suauiter'; MS directly quotes Wisdom"
       }
     ]
   },
@@ -589,31 +755,45 @@
     "rhwis-l110-d1e429": [
       {
         "candidate_id": "adcd-l20-d1e3237",
-        "intersectionCount": 17
+        "intersectionCount": 17,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Matt 25 'Esuriui et dedistis mihi manducare'; MS attributes to 'Matth. 25', not City of God"
       },
       {
         "candidate_id": "adcd-l20-d1e3297",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites Matt 25 works of mercy; adcd sources cite Matt 25 damnation; both cite Matt 25 independently"
       },
       {
         "candidate_id": "adcd-l21-d1e3616",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites Matt 25 works of mercy; adcd sources cite Matt 25 damnation; both cite Matt 25 independently"
       },
       {
         "candidate_id": "adcd-l21-d1e3514",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites Matt 25:35; adcd cites Matt 25:41 and discusses hellfire; both cite Matt 25 independently"
       },
       {
         "candidate_id": "adcd-l21-d1e3603",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites Matt 25 works of mercy; adcd is about apocatastasis debate; no shared text"
       },
       {
         "candidate_id": "adcd-l21-d1e3644",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites Matt 25:35 works of mercy; adcd cites Matt 25:41 'Discedite...in ignem aeternum'; both cite Matt 25 independently"
       },
       {
         "candidate_id": "adcd-l21-d1e3609",
-        "intersectionCount": 6
+        "intersectionCount": 6,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Matt 25 'Esuriui et dedistis mihi manducare...Venite benedicti'; MS attributes to 'Matth. 25.'"
       }
     ]
   },
@@ -621,7 +801,9 @@
     "rhwis-l115-d1e330": [
       {
         "candidate_id": "adcd-l5-d1e774",
-        "intersectionCount": 6
+        "intersectionCount": 6,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Matt passages about letting works be seen; MS attributes to 'Matth. 10.'"
       }
     ]
   },
@@ -629,17 +811,23 @@
     "rhwis-l121-d1e202": [
       {
         "candidate_id": "adcd-l20-d1e3281",
-        "intersectionCount": 6
+        "intersectionCount": 6,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Rev 14:13 'Beati mortui qui in Domino moriuntur ut requiescant a laboribus suis'; MS attributes to 'Apoc. 14.'"
       }
     ],
     "rhwis-l121-d1e246": [
       {
         "candidate_id": "adcd-l19-d1e3134",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       },
       {
         "candidate_id": "adcd-l20-d1e3313",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       }
     ]
   },
@@ -647,11 +835,15 @@
     "rhwis-l122-d1e236": [
       {
         "candidate_id": "adcd-l12-d1e1739",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       },
       {
         "candidate_id": "adcd-l10-d1e1392",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites Rom 12:3 'non plus sapere quam oportet sed sapere ad sobrietatem'; adcd is about true sacrifice; no shared text"
       }
     ]
   },
@@ -659,19 +851,27 @@
     "rhwis-l123-d1e95": [
       {
         "candidate_id": "adcd-l22-d1e3827",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites Wis 9 and Rom 1; adcd-l22-d1e3827 also cites Rom 1:20; false positive"
       },
       {
         "candidate_id": "adcd-l8-d1e1140",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites Wis 9 and Rom 1; adcd is about Christian knowledge of Platonic philosophy; no shared direct quote"
       },
       {
         "candidate_id": "adcd-l8-d1e1150",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Rom 1:20 'invisibilia Dei...intellecta conspiciuntur'; MS attributes to 'ad Roman. 1.'"
       },
       {
         "candidate_id": "adcd-l12-d1e1733",
-        "intersectionCount": 6
+        "intersectionCount": 6,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Wis 9:13-15 'Quis hominum potest scire consilium Dei'; MS attributes to Wisdom"
       }
     ]
   },
@@ -679,7 +879,9 @@
     "rhwis-l127-d1e209": [
       {
         "candidate_id": "adcd-l16-d1e2473",
-        "intersectionCount": 6
+        "intersectionCount": 6,
+        "status": "not_found",
+        "note": "false positive \u2014 shared Abraham/covenant vocabulary from Genesis; MS cites 'Augustinus contra Faustum lib. 12. cap. 30.' not City of God"
       }
     ]
   },
@@ -687,7 +889,9 @@
     "rhwis-l129-d1e446": [
       {
         "candidate_id": "adcd-l15-d1e2157",
-        "intersectionCount": 8
+        "intersectionCount": 8,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Gal 4:31 'non sumus ancillae filii sed liberae qua libertate Christus nos liberauit'; MS cites Aug. for Codrus story (book 18), unrelated to this candidate"
       }
     ]
   },
@@ -695,21 +899,29 @@
     "rhwis-l130-d1e95": [
       {
         "candidate_id": "adcd-l11-d1e1555",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       }
     ],
     "rhwis-l130-d1e301": [
       {
         "candidate_id": "adcd-l21-d1e3597",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 MS is about Esau/Jacob; no additional City of God attribution"
       },
       {
         "candidate_id": "adcd-l15-d1e2170",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS is about Esau/Jacob; adcd is about Romulus/Remus and the two cities; no shared text"
       },
       {
         "candidate_id": "adcd-l21-d1e3575",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS is about Esau/Jacob allegory for flesh/spirit; adcd cites Ecclus 40:1 on the heavy yoke; no shared direct quote"
       }
     ]
   },
@@ -717,21 +929,29 @@
     "rhwis-l131-d1e95": [
       {
         "candidate_id": "adcd-l12-d1e213",
-        "intersectionCount": 7
+        "intersectionCount": 7,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Wis 8:1 'attingit a fine usque ad finem fortiter et disponit omnia suauiter'; MS attributes to 'Sap. 8'"
       },
       {
         "candidate_id": "adcd-l15-d1e2160",
-        "intersectionCount": 7
+        "intersectionCount": 7,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Wis 8:1 'attingit a fine usque ad finem fortiter et disponit omnia suauiter'; MS attributes to 'Sap. 8'"
       }
     ],
     "rhwis-l131-d1e423": [
       {
         "candidate_id": "adcd-l11-d1e1568",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       },
       {
         "candidate_id": "adcd-l11-d1e1660",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       }
     ]
   },
@@ -739,7 +959,9 @@
     "rhwis-l135-d1e251": [
       {
         "candidate_id": "adcd-l17-d1e2708",
-        "intersectionCount": 10
+        "intersectionCount": 10,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Matt 1:21 'Vocabis nomen eius Iesum. Ipse enim saluum faciet populum suum'; MS attributes to 'Matth. 1.'"
       }
     ]
   },
@@ -747,7 +969,9 @@
     "rhwis-l139-d1e221": [
       {
         "candidate_id": "adcd-l21-d1e3647",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites Deut 32 and Matt 23 on three kinds of father; adcd is about purgatorial fire; no shared text"
       }
     ]
   },
@@ -755,17 +979,23 @@
     "rhwis-l143-d1e121": [
       {
         "candidate_id": "adcd-l11-d1e1650",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS is about Egyptian plagues; adcd is about the perfect number 6 and creation; no shared text"
       },
       {
         "candidate_id": "adcd-l12-d1e1752",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS is about Egyptian plagues; adcd is about God knowing infinite numbers; no shared text"
       }
     ],
     "rhwis-l143-d1e262": [
       {
         "candidate_id": "adcd-l5-d1e743",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       }
     ]
   },
@@ -779,7 +1009,9 @@
       },
       {
         "candidate_id": "adcd-l22-d1e3782",
-        "intersectionCount": 14
+        "intersectionCount": 14,
+        "status": "encoded",
+        "note": "genuine quote; first clause already encoded as adcd-l22-d1e3779; second clause 'Efficacem quippe potentiam...' encoded with adcd-l22-d1e3782@46-70; MS attributes 'August 22. de ciuit. DEI cap. 23.'"
       }
     ]
   },
@@ -787,7 +1019,9 @@
     "rhwis-l147-d1e357": [
       {
         "candidate_id": "adcd-l20-d1e3281",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       }
     ]
   },
@@ -795,17 +1029,23 @@
     "rhwis-l150-d1e185": [
       {
         "candidate_id": "adcd-l5-d1e736",
-        "intersectionCount": 10
+        "intersectionCount": 10,
+        "status": "encoded",
+        "note": "genuine quote of Virgil Aeneid 6; MS cites 'Augustin. 5. de Ciuitate DEI, cap. 12.' and 'Virgilius 6. Aeneid'; encoded adcd-l5-d1e736@88-105"
       }
     ],
     "rhwis-l150-d1e257": [
       {
         "candidate_id": "adcd-l10-d1e1388",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Ps 15:2 'Dixi Domino Deus meus es tu quoniam bonorum meorum non eges'; MS attributes to Psalm"
       },
       {
         "candidate_id": "adcd-l19-d1e3181",
-        "intersectionCount": 6
+        "intersectionCount": 6,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Ps 15:2 'Dixi Domino Deus meus es tu quoniam bonorum meorum non eges'; MS attributes to Psalm"
       }
     ]
   },
@@ -813,7 +1053,9 @@
     "rhwis-l155-d1e139": [
       {
         "candidate_id": "adcd-l8-d1e1144",
-        "intersectionCount": 7
+        "intersectionCount": 7,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Exod 3:14 'Ego sum qui sum...Qui est misit me ad uos'; MS attributes to Exodus"
       }
     ]
   },
@@ -821,7 +1063,9 @@
     "rhwis-l158-d1e350": [
       {
         "candidate_id": "adcd-l18-d1e2775",
-        "intersectionCount": 21
+        "intersectionCount": 21,
+        "status": "encoded",
+        "note": "paraphrase of City of God 18 account of Athens naming; MS cites '8 de Ciui. DEI cap. 10' (likely printing error for 18); encoded @19-165"
       }
     ]
   },
@@ -829,27 +1073,37 @@
     "rhwis-l164-d1e172": [
       {
         "candidate_id": "adcd-l8-d1e1223",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites Fulgentius on idol origins; adcd cites Hermes Trismegistus; thematic overlap only"
       },
       {
         "candidate_id": "adcd-l8-d1e1226",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites Diophanes/Ninus on idol origins; adcd cites Hermes Trismegistus on Egyptian temples; thematic overlap only"
       }
     ],
     "rhwis-l164-d1e408": [
       {
         "candidate_id": "adcd-l1-d1e55",
-        "intersectionCount": 8
+        "intersectionCount": 8,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Job 1:21 'Dominus dedit Dominus abstulit'; MS attributes to 'Hieronym.'"
       }
     ],
     "rhwis-l164-d1e462": [
       {
         "candidate_id": "adcd-l20-d1e3329",
-        "intersectionCount": 10
+        "intersectionCount": 10,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite 1 Thess 4 'Nolumus uos ignorare fratres de dormientibus'; MS attributes to '1. Thessal. 4.'"
       },
       {
         "candidate_id": "adcd-l20-d1e3281",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites 'Augustinus de visitatione infirmorum lib. 1' (not City of God); false positive"
       }
     ]
   },
@@ -857,7 +1111,9 @@
     "rhwis-l168-d1e297": [
       {
         "candidate_id": "adcd-l1-d1e87",
-        "intersectionCount": 21
+        "intersectionCount": 21,
+        "status": "encoded",
+        "note": "paraphrase of City of God Regulus story; MS cites '5. de Ciuitate DEI cap. 15 vel 19' (Book 1 chapter 15 in modern editions); encoded @18-127"
       }
     ]
   },
@@ -865,19 +1121,27 @@
     "rhwis-l171-d1e177": [
       {
         "candidate_id": "adcd-l21-d1e3651",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       },
       {
         "candidate_id": "adcd-l21-d1e3660",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       },
       {
         "candidate_id": "adcd-l19-d1e3193",
-        "intersectionCount": 7
+        "intersectionCount": 7,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Matt 6:12 'Dimitte nobis debita nostra sicut et nos dimittimus debitoribus nostris'; MS attributes to 'Matt. 6.'"
       },
       {
         "candidate_id": "adcd-l21-d1e3600",
-        "intersectionCount": 7
+        "intersectionCount": 7,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Matt 6:12 'Dimitte nobis debita nostra sicut et nos dimittimus debitoribus nostris'; MS attributes to 'Matt. 6.'"
       }
     ]
   },
@@ -885,11 +1149,15 @@
     "rhwis-l172-d1e338": [
       {
         "candidate_id": "adcd-l17-d1e2610",
-        "intersectionCount": 6
+        "intersectionCount": 6,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Col 3:3 'Mortui enim estis et vita vestra abscondita est cum Christo in Deo'; MS attributes to 'Apostolus loquebatur ad Coloss. 3.'"
       },
       {
         "candidate_id": "adcd-l20-d1e3307",
-        "intersectionCount": 9
+        "intersectionCount": 9,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Col 3:3 'Mortui enim estis et vita vestra abscondita est cum Christo in Deo'; MS attributes to 'Apostolus loquebatur ad Coloss. 3.'"
       }
     ]
   },
@@ -897,7 +1165,9 @@
     "rhwis-l174-d1e224": [
       {
         "candidate_id": "adcd-l17-d1e2610",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Col 3:1-2 'quae sursum sunt sapite'; MS attributes to 'ad Coloss. 3.'"
       }
     ]
   },
@@ -905,27 +1175,39 @@
     "rhwis-l177-d1e204": [
       {
         "candidate_id": "adcd-l8-d1e1140",
-        "intersectionCount": 12
+        "intersectionCount": 12,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Rom 1 'euanuerunt in cogitationibus suis'; MS attributes to 'Apostolus ad Rom. 1.'"
       },
       {
         "candidate_id": "adcd-l14-d1e2142",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites Rom 1; adcd-l14-d1e2142 (two cities passage) shares vocabulary but no direct quote"
       },
       {
         "candidate_id": "adcd-l11-d1e1616",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Gen 1:3/God's knowledge; no explicit attribution to City of God in MS"
       },
       {
         "candidate_id": "adcd-l8-d1e1150",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Rom 1:20 'invisibilia Dei...intellecta conspiciuntur'; MS attributes to 'Apostolus ad Rom. 1.'"
       },
       {
         "candidate_id": "adcd-l22-d1e3827",
-        "intersectionCount": 6
+        "intersectionCount": 6,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Rom 1:20 'invisibilia Dei per ea quae facta sunt intellecta conspiciuntur'; MS attributes to 'Apostolus ad Rom. 1.'"
       },
       {
         "candidate_id": "adcd-l8-d1e1204",
-        "intersectionCount": 7
+        "intersectionCount": 7,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Rom 1:21 'euanuerunt in cogitationibus suis et obscuratum est insipiens cor eorum'; MS attributes to 'Apostolus ad Rom. 1.'"
       }
     ]
   },
@@ -933,11 +1215,15 @@
     "rhwis-l178-d1e316": [
       {
         "candidate_id": "adcd-l20-d1e3329",
-        "intersectionCount": 11
+        "intersectionCount": 11,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite 1 Thess 4 'Dominus in iussu et in uoce archangeli'; MS attributes to 'Apostolus 1. Thess. 4.'"
       },
       {
         "candidate_id": "adcd-l18-d1e3005",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       }
     ]
   },
@@ -945,7 +1231,9 @@
     "rhwis-l181-d1e115": [
       {
         "candidate_id": "adcd-l16-d1e2331",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       }
     ]
   },
@@ -953,7 +1241,9 @@
     "rhwis-l182-d1e265": [
       {
         "candidate_id": "adcd-l11-d1e1574",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS is about women and gratitude, Eccles 26; adcd is about founding of the holy city; no shared text"
       }
     ]
   },
@@ -961,7 +1251,9 @@
     "rhwis-l188-d1e370": [
       {
         "candidate_id": "adcd-l20-d1e3329",
-        "intersectionCount": 10
+        "intersectionCount": 10,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite 1 Thess 4 'Nolumus ignorare fratres de dormientibus'; MS attributes to 'Apostolus 1. Thessalonic. 4.'"
       }
     ]
   },
@@ -969,31 +1261,45 @@
     "rhwis-l189-d1e254": [
       {
         "candidate_id": "adcd-l20-d1e3237",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites 'Augustinus 12. super Genes. ad literam' (not City of God); false positive"
       },
       {
         "candidate_id": "adcd-l20-d1e3297",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites 'Augustinus 12. super Genes. ad literam' (not City of God); false positive"
       },
       {
         "candidate_id": "adcd-l21-d1e3514",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites 'Augustinus 12. super Genes. ad literam' (not City of God); false positive"
       },
       {
         "candidate_id": "adcd-l21-d1e3603",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites 'Augustinus 12. super Genes. ad literam' (not City of God); false positive"
       },
       {
         "candidate_id": "adcd-l21-d1e3609",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites 'Augustinus 12. super Genes. ad literam' (not City of God); false positive"
       },
       {
         "candidate_id": "adcd-l21-d1e3616",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites 'Augustinus 12. super Genes. ad literam' (not City of God); false positive"
       },
       {
         "candidate_id": "adcd-l21-d1e3644",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites 'Augustinus 12. super Genes. ad literam' (not City of God); false positive"
       }
     ]
   },
@@ -1001,13 +1307,17 @@
     "rhwis-l191-d1e281": [
       {
         "candidate_id": "adcd-l5-d1e743",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites 'Aug. in quadam epistola' (not City of God) and 'Aug. 12. super Genes. ad literam'; not City of God"
       }
     ],
     "rhwis-l191-d1e333": [
       {
         "candidate_id": "adcd-l14-d1e2136",
-        "intersectionCount": 4
+        "intersectionCount": 4,
+        "status": "not_found",
+        "note": "false positive \u2014 score=4; no explicit City of God attribution in MS paragraph"
       }
     ]
   },
@@ -1015,7 +1325,9 @@
     "rhwis-l192-d1e167": [
       {
         "candidate_id": "adcd-l20-d1e3291",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites Rom 13 and Eph 5 on sleep as sin; adcd is about resurrection of bodies; no shared text"
       }
     ]
   },
@@ -1023,7 +1335,9 @@
     "rhwis-l193-d1e199": [
       {
         "candidate_id": "adcd-l3-d1e413",
-        "intersectionCount": 5
+        "intersectionCount": 5,
+        "status": "not_found",
+        "note": "false positive \u2014 MS cites Aristotle on habit; adcd cites Sallust on civil war; no shared text"
       }
     ]
   },
@@ -1031,11 +1345,15 @@
     "rhwis-l195-d1e215": [
       {
         "candidate_id": "adcd-l11-d1e1568",
-        "intersectionCount": 7
+        "intersectionCount": 7,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite 1 Thess 5:5 'omnes uos filii lucis estis et filii diei'; MS attributes to '1. Thess. 5.'"
       },
       {
         "candidate_id": "adcd-l11-d1e1660",
-        "intersectionCount": 7
+        "intersectionCount": 7,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite 1 Thess 5:5 'omnes uos filii lucis estis et filii diei non sumus noctis neque tenebrarum'; MS attributes to '1. Thess. 5.' and 'de sen. prosperi'"
       }
     ]
   },
@@ -1043,15 +1361,21 @@
     "rhwis-l196-d1e111": [
       {
         "candidate_id": "adcd-l8-d1e1140",
-        "intersectionCount": 14
+        "intersectionCount": 14,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Rom 1:21 'euanuerunt in cogitationibus suis'; MS attributes to 'Apostolo, Roman. 1.'"
       },
       {
         "candidate_id": "adcd-l8-d1e1204",
-        "intersectionCount": 14
+        "intersectionCount": 14,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Rom 1:21 'euanuerunt in cogitationibus suis'; MS attributes to 'Apostolo, Roman. 1.'"
       },
       {
         "candidate_id": "adcd-l14-d1e2142",
-        "intersectionCount": 7
+        "intersectionCount": 7,
+        "status": "not_found",
+        "note": "false positive \u2014 both cite Rom 1:21 'euanuerunt in cogitationibus suis et obscuratum est insipiens cor eorum'; MS attributes to 'Apostolo, Roman. 1.'"
       }
     ]
   },
